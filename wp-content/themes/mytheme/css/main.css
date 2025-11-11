@@ -1,0 +1,193 @@
+body {
+    background-color: white;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: gray;
+}
+
+/* Хедер */
+.header_section {
+    background: #333;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header_logo {
+    height: 40px;
+}
+
+.header_nav {
+    display: flex;
+    gap: 15px;
+}
+
+.header_nav_menu {
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.header_nav ul {
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.header_nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Основной контент */
+.main {
+    flex-grow: 1;
+    display: flex;
+    gap: 20px;
+    width: 1200px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+.main_page {
+    width: 800px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+.main_post {
+    width: 800px;
+    margin: 20px auto;
+    padding: 0 10px;
+}
+
+/* контент главной страницы */
+.content {
+    display: flex;
+    flex-direction: column;
+}
+
+.content_item {
+    padding: 15px;
+    border: 1.5px solid #ddd;
+    margin-bottom: 20px;
+    background-color: lightslategray;
+}
+
+.content_item_title {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.content_item_title a {
+    color: #333;
+    text-decoration: none;
+}
+
+/* категории */
+.categories {
+    background: white;
+    padding: 15px;
+    border: 1px solid #ddd;
+}
+
+.categories_title {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.categories_list {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.categories_list a {
+    color: #333;
+    text-decoration: none;
+    padding: 5px 0;
+}
+
+/* Страницы */
+.page_item_content {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: lightslategray;
+}
+
+.page_item_title {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.page_item_content p {
+    margin-bottom: 15px;
+}
+
+/* Посты */
+.post_item_content {
+
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    background-color: lightslategray;
+}
+
+.blog_item_title {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Футер */
+.footer_section {
+    background: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+}
+
+.footer_nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.footer_nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.home_link {
+    color: white;
+}
+
+.footer_copyright {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+.footer_categories h4 {
+    margin-bottom: 10px;
+}
+
+.footer_categories a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.footer_categories a:hover {
+    color: white;
+}
